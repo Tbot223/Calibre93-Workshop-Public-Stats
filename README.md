@@ -1,2 +1,36 @@
-# Calibre93-Workshop-Public-Stats
-Public numeric Steam Workshop statistics for Calibre 93 (3847193090)
+# Calibre 93 — Workshop public statistics
+
+Public numeric snapshots for Steam Workshop item 3847193090; scheduled every three hours.
+
+Latest collection: 2026-12-20T20:47:03+09:00
+
+All times include their UTC offset; failed rows contain no counters.
+
+| Checked at | Subscribers | Views | Favorites | Lifetime subscriptions | Lifetime favorites | Collection | Last update |
+|---|---:|---:|---:|---:|---:|---|---|
+| 2026-12-18T04:22:48+09:00 | 30 | 212 | 10 | 49 | 11 | success | 2026-12-17T06:05:23+09:00 |
+| 2026-12-18T04:50:27+09:00 | — | — | — | — | — | failed | — |
+| 2026-12-18T04:52:36+09:00 | — | — | — | — | — | failed | — |
+| 2026-12-18T04:55:26+09:00 | 30 | 212 | 10 | 50 | 11 | success | 2026-12-17T06:05:23+09:00 |
+| 2026-12-18T10:25:38+09:00 | 31 | 215 | 10 | 51 | 11 | success | 2026-12-17T06:05:23+09:00 |
+| 2026-12-18T16:26:51+09:00 | 34 | 219 | 11 | 54 | 12 | success | 2026-12-17T06:05:23+09:00 |
+| 2026-12-18T22:24:29+09:00 | 35 | 219 | 11 | 55 | 12 | success | 2026-12-17T06:05:23+09:00 |
+| 2026-12-19T04:23:49+09:00 | — | — | — | — | — | failed | — |
+| 2026-12-19T05:52:56+09:00 | 40 | 229 | 11 | 60 | 12 | partial | 2026-12-19T00:43:14+09:00 |
+| 2026-12-19T10:24:51+09:00 | 42 | 231 | 11 | 62 | 12 | success | 2026-12-19T00:43:14+09:00 |
+| 2026-12-19T16:24:26+09:00 | 46 | 236 | 11 | 66 | 12 | success | 2026-12-19T00:43:14+09:00 |
+| 2026-12-19T18:17:18+09:00 | 46 | 236 | 11 | 66 | 12 | success | 2026-12-19T00:43:14+09:00 |
+| 2026-12-19T19:25:17+09:00 | 47 | 242 | 11 | 67 | 12 | success | 2026-12-19T00:43:14+09:00 |
+| 2026-12-19T22:24:07+09:00 | 51 | 244 | 11 | 71 | 12 | success | 2026-12-19T00:43:14+09:00 |
+| 2026-12-20T01:24:33+09:00 | 55 | 248 | 11 | 75 | 12 | success | 2026-12-19T00:43:14+09:00 |
+| 2026-12-20T04:23:35+09:00 | 55 | 251 | 11 | 75 | 12 | success | 2026-12-19T00:43:14+09:00 |
+| 2026-12-20T07:23:31+09:00 | 56 | 253 | 11 | 76 | 12 | success | 2026-12-19T00:43:14+09:00 |
+| 2026-12-20T10:23:42+09:00 | 58 | 253 | 11 | 78 | 12 | success | 2026-12-19T00:43:14+09:00 |
+| 2026-12-20T13:25:20+09:00 | 59 | 255 | 11 | 79 | 12 | success | 2026-12-19T00:43:14+09:00 |
+| 2026-12-20T16:24:28+09:00 | 59 | 257 | 11 | 79 | 12 | partial | 2026-12-20T15:14:27+09:00 |
+| 2026-12-20T19:23:59+09:00 | 59 | 260 | 11 | 79 | 12 | partial | 2026-12-20T16:41:14+09:00 |
+| 2026-12-20T20:47:03+09:00 | 59 | 261 | 11 | 79 | 12 | success | 2026-12-20T16:41:14+09:00 |
+
+Machine-readable data: [history.jsonl](history.jsonl).
+Public Steam page: https://steamcommunity.com/sharedfiles/filedetails/?id=3847193090
+No change-note text, internal error details, credentials or source code are mirrored.
