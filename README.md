@@ -2,7 +2,7 @@
 
 Public numeric snapshots for Steam Workshop item 3847193090; scheduled every three hours.
 
-Latest collection: 2026-12-24T10:25:03+09:00
+Latest collection: 2026-12-24T13:26:51+09:00
 
 All times include their UTC offset; failed rows contain no counters.
 
@@ -59,6 +59,7 @@ All times include their UTC offset; failed rows contain no counters.
 | 2026-12-24T04:24:58+09:00 | 588 | 313 | 14 | 770 | 16 | success | 2026-12-22T01:02:23+09:00 |
 | 2026-12-24T07:24:21+09:00 | 628 | 317 | 14 | 834 | 16 | success | 2026-12-22T01:02:23+09:00 |
 | 2026-12-24T10:25:03+09:00 | 631 | 319 | 14 | 866 | 16 | success | 2026-12-22T01:02:23+09:00 |
+| 2026-12-24T13:26:51+09:00 | 653 | 319 | 14 | 904 | 16 | success | 2026-12-22T01:02:23+09:00 |
 
 Machine-readable data: [history.jsonl](history.jsonl).
 Public Steam page: https://steamcommunity.com/sharedfiles/filedetails/?id=3847193090
